@@ -1,0 +1,9 @@
+{
+  "additionalFiles": "../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../..",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32:PartitionScheme=min_spiffs",
+  "hardwareFolders": "/home/bijithpn/.arduino15/packages/esp32/hardware/esp32/3.3.12,/home/bijithpn/.arduino15/packages/esp32/hardware/esp32/3.3.12",
+  "otherLibrariesFolders": "/home/bijithpn/Arduino/libraries",
+  "sketchLocation": "/home/bijithpn/develop/esp32-display-projects/esp32_hub/firmware/hub"
+}
